@@ -18,6 +18,10 @@ title_include = [
     "sql", "database",
     # testing / security
     "qa", "tester", "test analyst", "test engineer", "cyber", "security analyst", "soc analyst",
+    # AI / machine learning / data science
+    "ai", "artificial intelligence", "machine learning", "ml", "deep learning", "mlops",
+    "data scientist", "data science", "llm", "genai", "generative ai", "nlp",
+    "computer vision", "prompt engineer", "rpa",
     # general tech ("junior"/"graduate" alone would let in Junior Accountant etc.)
     "it", "technology", "tech", "technical analyst", "it analyst", "computer science",
 ]
@@ -32,6 +36,9 @@ title_exclude = [
     "mechanical", "electrical", "maintenance", "field service", "hvac", "mortgage",
     "financial analyst", "credit", "buyer", "driver", "warehouse", "chef",
     "marketing", "accountant", "accounts", "payroll", "hr", "estate agent",
+    # "AI trainer" adverts are mostly freelance gig work rating chatbot answers, always open.
+    # Delete these three if you do want them.
+    "ai trainer", "ai training", "annotator",
 ]
 
 # Skip adverts whose description asks for at least this many years of experience

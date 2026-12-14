@@ -64,6 +64,7 @@ def main() -> None:
     sk.add_argument(
         "--role",
         choices=[
+            "ai",
             "development",
             "support",
             "data",

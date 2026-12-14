@@ -21,6 +21,14 @@ from ghostjobs.db import Posting, as_utc, utcnow
 
 # Kind of role, from the title. First match wins.
 ROLE_FAMILIES: list[tuple[str, re.Pattern]] = [
+    (
+    "ai",
+    re.compile(
+        r"\b(ai|artificial intelligence|machine learning|ml|mlops|deep learning|llm|genai|"
+        r"generative ai|nlp|computer vision|data scien\w*|prompt)\b",
+        re.I,
+    ),
+    ),
     ("data", re.compile(r"\b(data|bi|business intelligence|reporting|analytics|sql)\b", re.I)),
     ("testing", re.compile(r"\b(qa|test|tester|testing|quality assurance)\b", re.I)),
     ("security", re.compile(r"\b(cyber|security|soc)\b", re.I)),
